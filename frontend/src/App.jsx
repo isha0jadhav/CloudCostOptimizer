@@ -83,7 +83,7 @@ function App() {
 
                     <p className="text-gray-400 mt-3 text-lg">
 
-                        AWS EC2 Cost Monitoring Dashboard
+                        Cost Monitoring Dashboard
 
                     </p>
 
