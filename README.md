@@ -140,22 +140,6 @@ using AWS boto3 APIs.
 
 ---
 
-## 📸 Screenshots
-
-### Dashboard
-
-_Add dashboard screenshot here_
-
-### Instance Table
-
-_Add EC2 instance table screenshot here_
-
-### AWS EC2 Console
-
-_Add EC2 console screenshot here_
-
----
-
 ## ▶️ Installation
 
 ### Clone Repository
